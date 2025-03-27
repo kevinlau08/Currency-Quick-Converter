@@ -1,0 +1,1 @@
+{"name":"currency-quick-converter","version":"0.1.0","private":true,"type":"module","bin":{"cqc":"./src/cli.js"},"scripts":{"lint":"eslint .","test":"node tests/smoke.test.js"}}

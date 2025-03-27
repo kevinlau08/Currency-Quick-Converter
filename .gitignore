@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+*.log
+.env
+# build artifacts
+dist/
+.tmp/
+# editors
+.idea/
+.vscode/
+# os junk
+Thumbs.db
+# project files
+CLAUDE.md
+.claude
+AGENTS.md
