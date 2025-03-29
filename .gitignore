@@ -1,16 +1,14 @@
 node_modules/
-.DS_Store
-*.log
 .env
-# build artifacts
 dist/
-.tmp/
-# editors
-.idea/
-.vscode/
-# os junk
+.DS_Store
 Thumbs.db
+# editors
+.vscode/
+# build artifacts
+.tmp/
+AGENTS.md
 # project files
 CLAUDE.md
 .claude
-AGENTS.md
+.cache-rates.json
